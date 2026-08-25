@@ -79,6 +79,15 @@ REPORTE TÉCNICO (Quarto)
 2. Ningún script existe sin resultado reportado y trazable.
 3. Todo número publicado proviene de un log de ejecución, no de transcripción manual.
 
+## Recomendaciones Estratégicas (Prioridades de Negocio)
+
+| # | Prioridad | Evidencia empírica | Acción de negocio |
+|---|-----------|--------------------|-------------------|
+
+| 1 | **Auditoría de fibra óptica** | `internet_fiber` OR = 4.415 (IC 2.77–7.03): el mayor factor de riesgo | Investigar calidad de servicio, precio y soporte técnico en clientes fiber |
+| 2 | **Migración a contratos largos** | `contract_2y` OR = 0.229 y `contract_1y` OR = 0.471: el mayor factor protector | Incentivar con descuentos la migración de month-to-month a contratos de 1–2 años |
+| 3 | **Onboarding de clientes nuevos** | 55.48% del churn ocurre en los primeros 12 meses; `tenure_z` OR = 0.455 | Programa de acompañamiento en los primeros meses críticos |
+
 ## Autor
 
 **Zadquiel E. Nieves** — Estudiante de Estadística y Ciencias Actuariales, Universidad Central de Venezuela (UCV).

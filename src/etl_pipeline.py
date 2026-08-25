@@ -5,12 +5,10 @@ from pathlib import Path
 import polars as pl
 
 # RUTAS (el GPS)
-
 RAW_PATH = Path("data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 OUT_DIR = Path("data/processed")
 
 # ESQUEMA (schema-on-read) TotalCharges se lee a PROPÓSITO como texto: viene sucio (celdas vacías o con espacios) y lo sanearemos en dos pasos controlados.
-
 SCHEMA: dict[str, pl.DataType] = {
     "customerID": pl.Utf8,        # clave primaria (cédula del cliente)
     "gender": pl.Categorical,
